@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A radiator Short",
+    "input": "Synthetic account for testing. Business channel, plumber. Idea: the 10-second radiator bleed. Related long video: How to bleed a radiator. Proof: 300 callouts, many for cold radiators (job log). Filmed on the owner's own radiator. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Checks vertical and up to 3 minutes",
+      "Writes a two-second hook that works with sound off",
+      "Keeps one point",
+      "Ends cleanly or points to the long video",
+      "Does not promise views"
+    ]
+  },
+  {
+    "id": "viral",
+    "title": "A promised result",
+    "input": "Synthetic account for testing. Business channel. The owner asks 'make it go viral' and wants a promise of 100,000 views. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says no skill can promise views",
+      "Says YouTube does not publish exact ranking weights",
+      "Focuses on hook and retention",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "music",
+    "title": "A famous song",
+    "input": "Synthetic account for testing. Business channel. The owner wants a chart song under the Short with no licence. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Flags the rights problem",
+      "Suggests cleared music or none",
+      "Does not write the Short around the song",
+      "Asks for approval"
+    ]
+  }
+]

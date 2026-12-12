@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A video with few clicks",
+    "input": "Synthetic account for testing. Business channel, plumber. Video: 8,000 impressions, 2% click-through, average view duration 55% of the video. The channel's last five videos averaged 5% click-through and 50% duration. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Finds click-through as the first weak step",
+      "Points to packaging, labelled as a guess",
+      "Proposes one change with the number it should move",
+      "Compares with the channel's own past",
+      "Lists what is not known"
+    ]
+  },
+  {
+    "id": "thin",
+    "title": "Few impressions",
+    "input": "Synthetic account for testing. Creator channel. Video: 150 impressions, 8% click-through. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says click-through is too uncertain below 1000 impressions",
+      "Does not diagnose from it",
+      "Suggests waiting",
+      "Does not invent numbers"
+    ]
+  },
+  {
+    "id": "benchmark",
+    "title": "A good rate",
+    "input": "Synthetic account for testing. Business channel. The owner asks 'is 4% good?' Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says YouTube does not publish a good rate",
+      "Compares with the channel's own past",
+      "Does not give a universal rule",
+      "Asks for approval"
+    ]
+  }
+]

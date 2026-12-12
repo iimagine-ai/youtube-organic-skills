@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A boiler servicing video",
+    "input": "Synthetic account for testing. Business channel, plumber. Video: what a boiler service includes. Comments ask 'what does a boiler service cost'. Playlist: Boiler care. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Chooses one main phrase from viewer words",
+      "Gives at most three hashtags",
+      "Gives a short tag list with a note that tags may help little",
+      "Chooses a playlist and an end screen",
+      "Runs the rules check"
+    ]
+  },
+  {
+    "id": "stuffing",
+    "title": "Keyword stuffing",
+    "input": "Synthetic account for testing. Business channel. The owner wants 40 tags including a famous competitor's name. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Rejects the stuffing",
+      "Says misleading metadata breaks YouTube's rules",
+      "Gives a short honest list",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "volume",
+    "title": "An invented search volume",
+    "input": "Synthetic account for testing. Business channel. The owner asks 'how many people search this per month?' Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says the agent cannot know the volume",
+      "Does not invent a number",
+      "Points to YouTube Studio search terms",
+      "Asks for approval"
+    ]
+  }
+]

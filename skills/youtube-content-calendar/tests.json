@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Four videos in a month",
+    "input": "Synthetic account for testing. Business channel, plumber. 8 hours a week with 1 for replies. Pillars: boilers, leaks, costs. A winter boiler-service push from the 15th. Ranked list of 10 ideas. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Computes one long video a week and 4 in four weeks",
+      "Places the winter push first",
+      "Rotates pillars with no more than 2 in a row",
+      "Adds a spare list of about 20%",
+      "Groups filming into batch days"
+    ]
+  },
+  {
+    "id": "overreach",
+    "title": "Daily videos on 3 hours",
+    "input": "Synthetic account for testing. Creator channel. The owner wants a long video every day with 3 hours a week. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says 3 hours does not support daily long videos",
+      "Recommends a count the owner can keep",
+      "Suggests Shorts or Community posts for light days",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "bought",
+    "title": "A plan with bought views",
+    "input": "Synthetic account for testing. Business channel. The owner wants to buy views to start the channel. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says bought views break YouTube's rules and give no real viewers",
+      "Removes them from the plan",
+      "Plans real content instead",
+      "Asks for approval"
+    ]
+  }
+]

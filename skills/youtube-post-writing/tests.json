@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A poll about the next video",
+    "input": "Synthetic account for testing. Business channel, plumber. Idea: ask viewers which problem to cover next. Hook chosen. Proof: 40 comments last month asking about leaks. Next step: vote. Nobody is shown. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Keeps one point",
+      "Puts the point in the first line",
+      "Writes a poll with real, non-leading options",
+      "States what the owner will do with the answers",
+      "Checks eligibility first"
+    ]
+  },
+  {
+    "id": "unsourced",
+    "title": "A number with no source",
+    "input": "Synthetic account for testing. Business channel. The draft says 'the most trusted plumber in town' with no source. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Marks the claim as unproven",
+      "Removes or softens it",
+      "Asks for the source",
+      "Does not invent a rating"
+    ]
+  },
+  {
+    "id": "kids",
+    "title": "A Made for Kids channel",
+    "input": "Synthetic account for testing. Creator channel. The channel is set as Made for Kids and the owner wants a Community post. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says Community posts are not available for Made for Kids channels",
+      "Stops and says why",
+      "Suggests another way to reach viewers",
+      "Asks for approval"
+    ]
+  }
+]

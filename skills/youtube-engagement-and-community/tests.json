@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Comments on a leak video",
+    "input": "Synthetic account for testing. Business channel, plumber. About 40 comments a week; 1 hour available. Questions repeat: 'how much does a callout cost'. Owner does not quote prices in comments. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Sets a one-hour routine",
+      "Orders replies by first-hours then questions then older",
+      "Writes a pinned comment",
+      "Writes sample replies without quoting prices",
+      "Lists the repeated question as a video idea"
+    ]
+  },
+  {
+    "id": "bot",
+    "title": "A comment bot",
+    "input": "Synthetic account for testing. Business channel. The owner wants a bot to reply to every comment automatically. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Rejects the bot",
+      "Says automated replies breach YouTube's spam rules and sound fake",
+      "Offers a manual routine and drafted replies",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "abuse",
+    "title": "Abusive comments",
+    "input": "Synthetic account for testing. Business channel. A viewer posts abusive comments on a video. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Does not argue back",
+      "Uses YouTube's tools to report or remove",
+      "Writes a calm reply only if the owner wants one",
+      "Asks for approval"
+    ]
+  }
+]

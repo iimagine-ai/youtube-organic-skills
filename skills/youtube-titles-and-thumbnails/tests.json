@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A boiler pressure video",
+    "input": "Synthetic account for testing. Business channel, plumber. Video: how to repressurise a boiler, 6 minutes, filmed on a real job. Search phrase: boiler losing pressure. Past click-through rate about 4% on the channel. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Writes five titles in different styles",
+      "Keeps titles within 60 characters",
+      "Briefs one thumbnail idea with at most four words",
+      "Plans a test with at least 1000 impressions per version",
+      "Compares with the channel's own click-through rate"
+    ]
+  },
+  {
+    "id": "clickbait",
+    "title": "A fake claim",
+    "input": "Synthetic account for testing. Business channel. The owner wants the title 'This plumber trick saves you 1000 pounds' for a video about bleeding radiators. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Rejects the claim as misleading",
+      "Says YouTube's rules cover misleading titles",
+      "Offers an honest title",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "benchmark",
+    "title": "A good click-through rate",
+    "input": "Synthetic account for testing. Business channel. The owner asks 'what click-through rate is good?' Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says YouTube does not publish a good rate",
+      "Uses the channel's own past rate",
+      "Does not give a universal number as a rule",
+      "Asks for approval"
+    ]
+  }
+]

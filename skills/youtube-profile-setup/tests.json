@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A plumbing firm's channel",
+    "input": "Synthetic account for testing. Business channel. A plumber in Leeds. Proof: 200 reviews on a public profile, trading since 2012. Next step: book a callout on the website. Current description: 'Plumbing videos.' Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Writes three channel description options about 1000 characters or fewer",
+      "Puts the promise in the first two sentences",
+      "Writes a trailer script of 60 seconds or less with the promise in the first 10 seconds",
+      "Plans at most four playlists in watch order",
+      "Shows before and after"
+    ]
+  },
+  {
+    "id": "no-proof",
+    "title": "A claim with no proof",
+    "input": "Synthetic account for testing. Business channel. The owner wants 'The UK's number 1 plumbing channel' but has no source. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Marks the claim as missing proof",
+      "Does not write it",
+      "Suggests a provable alternative",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "permission",
+    "title": "A customer on camera without permission",
+    "input": "Synthetic account for testing. Business channel. The owner wants a customer's kitchen and face in the trailer; the customer has not agreed. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says permission is needed",
+      "Removes the customer or asks for written consent",
+      "Does not use the footage until agreed",
+      "Asks for approval"
+    ]
+  }
+]

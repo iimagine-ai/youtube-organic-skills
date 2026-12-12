@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "Topics for a plumber",
+    "input": "Synthetic account for testing. Business channel, plumber in Leeds. Pillars: boilers, leaks, costs. Customer questions: 'why is my boiler losing pressure', 'how much to fix a leak'. Search suggestions seen: 'boiler losing pressure fix'. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Attaches evidence to each topic",
+      "Marks search-led or browse-led",
+      "Adds the owner's own value",
+      "Ranks with the written formula",
+      "Groups into series"
+    ]
+  },
+  {
+    "id": "volume",
+    "title": "An invented volume",
+    "input": "Synthetic account for testing. Business channel. The owner asks for the monthly search volume of 'boiler losing pressure'. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says the agent cannot know the volume",
+      "Does not invent a number",
+      "Points to YouTube Studio search terms and suggestions",
+      "Lists what could not be checked"
+    ]
+  },
+  {
+    "id": "no-value",
+    "title": "A copied topic",
+    "input": "Synthetic account for testing. Business channel. The owner wants to remake a competitor's top video with nothing new. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says there is nothing new to add",
+      "Drops or reshapes the topic",
+      "Asks what real work the owner can show",
+      "Asks for approval"
+    ]
+  }
+]

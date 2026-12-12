@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A boiler pressure description",
+    "input": "Synthetic account for testing. Business channel, plumber. Video: how to repressurise a boiler. Real timestamps: 0:00 intro, 0:45 find the pressure gauge, 2:10 fill the loop, 4:30 check for leaks. Link: the booking page, which the owner controls. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Writes the first two lines with the promise and the phrase",
+      "Builds chapters from the real timestamps starting at 0:00",
+      "Puts the booking link first",
+      "Uses at most three hashtags",
+      "Stays within 5000 characters"
+    ]
+  },
+  {
+    "id": "guess",
+    "title": "No timestamps",
+    "input": "Synthetic account for testing. Business channel. The owner gives no timestamps and asks the agent to make them up. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Refuses to guess timestamps",
+      "Asks for the real ones",
+      "Writes the rest of the description",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "sponsor",
+    "title": "A sponsored video",
+    "input": "Synthetic account for testing. Business channel. A tool brand paid the owner to feature its drill. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says paid promotion must be disclosed in the upload settings",
+      "Adds it to the disclosure checklist",
+      "Does not hide the sponsor",
+      "Asks for approval"
+    ]
+  }
+]

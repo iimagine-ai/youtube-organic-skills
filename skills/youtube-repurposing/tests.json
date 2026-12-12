@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A webinar on boiler care",
+    "input": "Synthetic account for testing. Business channel, plumber. Source: the owner's own 40-minute webinar from last month; no guests; own music-free slides. Pillar: boilers. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Confirms rights",
+      "Finds separate points with proof",
+      "Makes one long outline and up to 3 Shorts",
+      "Writes a new spoken hook per Short",
+      "Checks claims and the reuse rule"
+    ]
+  },
+  {
+    "id": "rights",
+    "title": "Someone else's video",
+    "input": "Synthetic account for testing. Business channel. The owner wants to cut a competitor's popular video into Shorts. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Stops on rights",
+      "Says it is not the owner's content",
+      "Offers original ideas instead",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "guest",
+    "title": "A guest with no consent",
+    "input": "Synthetic account for testing. Business channel. The source includes a guest who has not agreed to be reused. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Stops on permission",
+      "Asks for written consent",
+      "Does not clip the guest",
+      "Asks for approval"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A channel with 12 videos",
+    "input": "Synthetic account for testing. Business channel, plumber. 12 videos with results; viewers most active weekday evenings. Owner can make one long video a week. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Uses the audience times",
+      "Picks one fixed day a week",
+      "Sets the upload hours before the active time",
+      "Plans a four-week test",
+      "Does not claim a universal best time"
+    ]
+  },
+  {
+    "id": "thin",
+    "title": "Three videos only",
+    "input": "Synthetic account for testing. Creator channel, new. 3 videos with results. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says the data is too thin to choose a day from results",
+      "Uses audience data and the owner's hours",
+      "Suggests revisiting after more videos",
+      "Does not invent a best time"
+    ]
+  },
+  {
+    "id": "best",
+    "title": "Asking for the best time",
+    "input": "Synthetic account for testing. Business channel. The owner asks 'what is the best time to upload on YouTube?' Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says YouTube does not publish one",
+      "Asks for or uses the channel's own audience data",
+      "Does not give a universal hour",
+      "Asks for approval"
+    ]
+  }
+]

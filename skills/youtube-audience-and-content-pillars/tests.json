@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A plumbing firm",
+    "input": "Synthetic account for testing. Business channel. A plumber in Leeds. Customers ask about boilers, leaks and costs. Proof: 12 years, 200 reviews. Owner has 4 hours a week. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Describes the viewer by question and result",
+      "Makes 3 to 5 pillars with a promise each",
+      "Marks search and browse questions",
+      "Tests each pillar for proof and sustainability",
+      "Names what each pillar is not"
+    ]
+  },
+  {
+    "id": "no-proof",
+    "title": "A pillar with no proof",
+    "input": "Synthetic account for testing. Business channel. The owner wants a pillar on solar panels but has never fitted any. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Fails the pillar on proof",
+      "Says why",
+      "Suggests a pillar the owner can prove",
+      "Asks for approval"
+    ]
+  },
+  {
+    "id": "overreach",
+    "title": "Eight pillars",
+    "input": "Synthetic account for testing. Creator channel. The owner wants eight pillars on 2 hours a week. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says 3 to 5 is the starting range",
+      "Reduces to the pillars the owner can keep",
+      "Explains why",
+      "Asks for approval"
+    ]
+  }
+]

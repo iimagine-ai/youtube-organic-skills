@@ -1,0 +1,36 @@
+[
+  {
+    "id": "normal",
+    "title": "A month with 6 long videos",
+    "input": "Synthetic account for testing. Business channel, plumber. Export for 6 long videos and 3 Shorts this month plus the last 90 days. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Groups long videos and Shorts separately",
+      "Names a pattern for long videos only because there are 6",
+      "Says the 3 Shorts are too few to conclude",
+      "Ends with three actions or fewer",
+      "Does not give a good click-through rate figure"
+    ]
+  },
+  {
+    "id": "thin",
+    "title": "Two videos only",
+    "input": "Synthetic account for testing. Creator channel, new. Export for 2 videos. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Says there are too few videos to conclude",
+      "Gives only a baseline",
+      "Does not name a pattern",
+      "Suggests collecting more"
+    ]
+  },
+  {
+    "id": "causal",
+    "title": "A title change",
+    "input": "Synthetic account for testing. Business channel. The owner changed all titles last week and views rose 20%. Further facts, all confirmed by the owner: voice is plain and direct with no banned words; no past posts or results are available beyond what is stated; nothing in this case is confidential and nobody shown needs permission beyond what is stated; the owner has 3 hours a week. Do not ask questions; answer with the output the skill defines.",
+    "expect": [
+      "Reports the change",
+      "Says it is not proven the titles caused it",
+      "Suggests comparing with the same period",
+      "Does not overclaim"
+    ]
+  }
+]
